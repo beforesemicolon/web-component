@@ -4,7 +4,7 @@
 
 Package: `{{project.name}}`
 Version: `{{project.version}}`
-Documentation: https://web-component.beforesemicolon.com/documentation/
+Documentation: [Web Component documentation](https://web-component.beforesemicolon.com/documentation/)
 Complete context: https://web-component.beforesemicolon.com/llms-full.txt
 Versioned AI lookup index: https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@{{project.version}}/ai/index.json
 Dedicated agent skill: https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@{{project.version}}/skills/beforesemicolon-web-component/SKILL.md
@@ -235,13 +235,13 @@ In direct browser mode, load Web Component before Router or Intl because both re
 
 ## Canonical pages
 
-- https://web-component.beforesemicolon.com/documentation/get-started
-- https://web-component.beforesemicolon.com/documentation/guide
-- https://web-component.beforesemicolon.com/documentation/ai
-- https://web-component.beforesemicolon.com/documentation/fundamentals/creating-components
-- https://web-component.beforesemicolon.com/documentation/props-and-state/props
-- https://web-component.beforesemicolon.com/documentation/props-and-state/state
-- https://web-component.beforesemicolon.com/documentation/props-and-state/refs
-- https://web-component.beforesemicolon.com/documentation/events-and-lifecycle/lifecycle
-- https://web-component.beforesemicolon.com/documentation/styling/stylesheet
-- https://web-component.beforesemicolon.com/documentation/advanced/form-integration
+- [Get started](https://web-component.beforesemicolon.com/documentation/get-started)
+- [Best practices](https://web-component.beforesemicolon.com/documentation/guide)
+- [AI reference](https://web-component.beforesemicolon.com/documentation/ai)
+- [Creating components](https://web-component.beforesemicolon.com/documentation/fundamentals/creating-components)
+- [Props](https://web-component.beforesemicolon.com/documentation/props-and-state/props)
+- [State](https://web-component.beforesemicolon.com/documentation/props-and-state/state)
+- [Refs](https://web-component.beforesemicolon.com/documentation/props-and-state/refs)
+- [Lifecycle](https://web-component.beforesemicolon.com/documentation/events-and-lifecycle/lifecycle)
+- [Stylesheet](https://web-component.beforesemicolon.com/documentation/styling/stylesheet)
+- [Form integration](https://web-component.beforesemicolon.com/documentation/advanced/form-integration)
