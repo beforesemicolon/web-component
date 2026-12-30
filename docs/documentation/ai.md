@@ -8,14 +8,14 @@ layout: document
 
 ## Dedicated agent skill
 
-Read or install [the web-component skill](https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@1.22.0/skills/beforesemicolon-web-component/SKILL.md)
+Read or install [the web-component skill](https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@1.22.1/skills/beforesemicolon-web-component/SKILL.md)
 from the installed npm package. Its path and resource manifest are in the
 versioned lookup index. Install the complete folder for offline access to
 the maintainer guide, all public APIs, and runnable examples.
 
 ## Version-specific lookup
 
-Use the [AI reference index](https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@1.22.0/ai/index.json) for version 1.22.0.
+Use the [AI reference index](https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@1.22.1/ai/index.json) for version 1.22.1.
 Replace the version in the URL with the installed version. Select a record path
 from the index to read exact exports, script order, examples, and source links.
 The same files are under `ai/` in the npm tarball. If a release predates this

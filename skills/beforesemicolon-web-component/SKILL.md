@@ -74,11 +74,11 @@ Do not load a separate Markup script when Web Component supplies that runtime.
 
 ## Choose a setup
 
-For classic HTML on Web Component 1.22.0, place the exact browser script
+For classic HTML on Web Component 1.22.1, place the exact browser script
 before the code that defines elements. Use only one runtime:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@1.22.0/dist/client.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@beforesemicolon/web-component@1.22.1/dist/client.js"></script>
 <status-label status-text="Ready"></status-label>
 <script>
     const { WebComponent } = window.BFS

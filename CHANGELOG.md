@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.22.1
+
+- Update the development and release toolchain, including the Site Builder and
+  Markup lockfile updates. Patch vulnerable glob, minimatch, parse5, semver, ws,
+  and cross-spawn dependencies.
+- Refresh documentation and packaged AI reference links for the patch release.
+- No public API changes.
+
 ## 1.22.0
 
 - Add a version-pinned AI reference in the npm package. Generate API facts from
