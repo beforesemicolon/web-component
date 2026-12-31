@@ -72,12 +72,12 @@
     "overrides": {
         "html-minifier": "npm:@keep-lts/html-minifier@4.0.1",
         "test-exclude": {
-            "glob": "15.0.10",
+            "glob": "15.0.14",
             "minimatch": "11.0.25"
         },
         "glob": {
             "minimatch": "11.0.25",
-            ".": "15.0.11"
+            ".": "15.0.14"
         },
         "nodemon": {
             "minimatch": "11.0.25"
